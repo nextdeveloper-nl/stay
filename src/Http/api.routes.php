@@ -5,10 +5,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -24,10 +24,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -43,10 +43,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -62,10 +62,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -81,10 +81,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -100,10 +100,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -119,10 +119,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -138,10 +138,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -157,10 +157,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -176,10 +176,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -195,10 +195,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -214,10 +214,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -233,10 +233,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -252,10 +252,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -271,10 +271,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -290,10 +290,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -309,10 +309,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -328,10 +328,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -347,10 +347,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -366,10 +366,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -385,10 +385,10 @@ Route::prefix('regime-consumer-mappings')->group(function () {
         Route::get('/', 'RegimeConsumerMappings\RegimeConsumerMappingsController@index');
         Route::get('/actions', 'RegimeConsumerMappings\RegimeConsumerMappingsController@getActions');
 
-Route::get('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
-Route::post('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
-Route::get('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
-Route::post('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
+Route::get('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
+Route::post('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
+Route::get('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
+Route::post('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_regime_consumer_mappings}/{subObjects}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_regime_consumer_mappings}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@show');
@@ -404,10 +404,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -423,10 +423,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -442,10 +442,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -461,10 +461,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -480,10 +480,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -499,10 +499,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -518,10 +518,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -537,10 +537,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -556,10 +556,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -575,10 +575,10 @@ Route::prefix('room-categories')->group(function () {
         Route::get('/', 'RoomCategories\RoomCategoriesController@index');
         Route::get('/actions', 'RoomCategories\RoomCategoriesController@getActions');
 
-Route::get('{stay_room_categories}/tags ', 'RoomCategories\RoomCategoriesController@tags');
-Route::post('{stay_room_categories}/tags ', 'RoomCategories\RoomCategoriesController@saveTags');
-Route::get('{stay_room_categories}/addresses ', 'RoomCategories\RoomCategoriesController@addresses');
-Route::post('{stay_room_categories}/addresses ', 'RoomCategories\RoomCategoriesController@saveAddresses');
+Route::get('{stay_room_categories}/tags', 'RoomCategories\RoomCategoriesController@tags');
+Route::post('{stay_room_categories}/tags', 'RoomCategories\RoomCategoriesController@saveTags');
+Route::get('{stay_room_categories}/addresses', 'RoomCategories\RoomCategoriesController@addresses');
+Route::post('{stay_room_categories}/addresses', 'RoomCategories\RoomCategoriesController@saveAddresses');
 
         Route::get('/{stay_room_categories}/{subObjects}', 'RoomCategories\RoomCategoriesController@relatedObjects');
         Route::get('/{stay_room_categories}', 'RoomCategories\RoomCategoriesController@show');
@@ -594,10 +594,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -1144,10 +1144,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -1165,10 +1165,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -1186,10 +1186,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -1207,10 +1207,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -1228,10 +1228,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -1249,10 +1249,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -1270,10 +1270,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -1291,10 +1291,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -1312,10 +1312,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -1333,10 +1333,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -1354,10 +1354,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -1375,10 +1375,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -1396,10 +1396,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -1417,10 +1417,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -1438,10 +1438,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -1459,10 +1459,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -1480,10 +1480,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -1501,10 +1501,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -1522,10 +1522,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -1543,10 +1543,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -1564,10 +1564,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -1585,10 +1585,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -1606,10 +1606,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -1627,10 +1627,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -1648,10 +1648,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -1669,10 +1669,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -1690,10 +1690,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -1711,10 +1711,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -1732,10 +1732,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -1753,10 +1753,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -1774,10 +1774,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -1795,10 +1795,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -1816,10 +1816,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -1837,10 +1837,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -1858,10 +1858,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -1879,10 +1879,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -1900,10 +1900,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -1921,10 +1921,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -1942,10 +1942,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -1963,10 +1963,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicy\CancellationPolicyController@index');
                 Route::get('/actions', 'CancellationPolicy\CancellationPolicyController@getActions');
 
-                Route::get('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@tags');
-                Route::post('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@saveTags');
-                Route::get('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@addresses');
-                Route::post('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
+                Route::get('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@tags');
+                Route::post('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@saveTags');
+                Route::get('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@addresses');
+                Route::post('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy}/{subObjects}', 'CancellationPolicy\CancellationPolicyController@relatedObjects');
                 Route::get('/{stay_cancellation_policy}', 'CancellationPolicy\CancellationPolicyController@show');
@@ -1984,10 +1984,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroup\AgencyGroupController@index');
                 Route::get('/actions', 'AgencyGroup\AgencyGroupController@getActions');
 
-                Route::get('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@tags');
-                Route::post('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@saveTags');
-                Route::get('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@addresses');
-                Route::post('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@saveAddresses');
+                Route::get('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@tags');
+                Route::post('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@saveTags');
+                Route::get('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@addresses');
+                Route::post('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@saveAddresses');
 
                 Route::get('/{stay_agency_group}/{subObjects}', 'AgencyGroup\AgencyGroupController@relatedObjects');
                 Route::get('/{stay_agency_group}', 'AgencyGroup\AgencyGroupController@show');
@@ -2005,10 +2005,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{scpds}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{scpds}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -2026,10 +2026,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroup\AgencyGroupController@index');
                 Route::get('/actions', 'AgencyGroup\AgencyGroupController@getActions');
 
-                Route::get('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@tags');
-                Route::post('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@saveTags');
-                Route::get('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@addresses');
-                Route::post('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@saveAddresses');
+                Route::get('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@tags');
+                Route::post('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@saveTags');
+                Route::get('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@addresses');
+                Route::post('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@saveAddresses');
 
                 Route::get('/{stay_agency_group}/{subObjects}', 'AgencyGroup\AgencyGroupController@relatedObjects');
                 Route::get('/{stay_agency_group}', 'AgencyGroup\AgencyGroupController@show');
@@ -2047,10 +2047,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicy\CancellationPolicyController@index');
                 Route::get('/actions', 'CancellationPolicy\CancellationPolicyController@getActions');
 
-                Route::get('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@tags');
-                Route::post('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@saveTags');
-                Route::get('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@addresses');
-                Route::post('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
+                Route::get('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@tags');
+                Route::post('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@saveTags');
+                Route::get('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@addresses');
+                Route::post('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy}/{subObjects}', 'CancellationPolicy\CancellationPolicyController@relatedObjects');
                 Route::get('/{stay_cancellation_policy}', 'CancellationPolicy\CancellationPolicyController@show');
@@ -2068,10 +2068,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{scpds}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{scpds}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -2089,10 +2089,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -2110,10 +2110,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -2131,10 +2131,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -2152,10 +2152,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -2173,10 +2173,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -2194,10 +2194,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -2215,10 +2215,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -2236,10 +2236,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -2257,10 +2257,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -2278,10 +2278,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -2299,10 +2299,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -2320,10 +2320,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -2341,10 +2341,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -2362,10 +2362,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -2383,10 +2383,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -2404,10 +2404,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -2425,10 +2425,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -2446,10 +2446,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroup\AgencyGroupController@index');
                 Route::get('/actions', 'AgencyGroup\AgencyGroupController@getActions');
 
-                Route::get('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@tags');
-                Route::post('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@saveTags');
-                Route::get('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@addresses');
-                Route::post('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@saveAddresses');
+                Route::get('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@tags');
+                Route::post('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@saveTags');
+                Route::get('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@addresses');
+                Route::post('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@saveAddresses');
 
                 Route::get('/{stay_agency_group}/{subObjects}', 'AgencyGroup\AgencyGroupController@relatedObjects');
                 Route::get('/{stay_agency_group}', 'AgencyGroup\AgencyGroupController@show');
@@ -2467,10 +2467,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{scpds}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{scpds}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -2488,10 +2488,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicy\CancellationPolicyController@index');
                 Route::get('/actions', 'CancellationPolicy\CancellationPolicyController@getActions');
 
-                Route::get('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@tags');
-                Route::post('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@saveTags');
-                Route::get('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@addresses');
-                Route::post('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
+                Route::get('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@tags');
+                Route::post('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@saveTags');
+                Route::get('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@addresses');
+                Route::post('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy}/{subObjects}', 'CancellationPolicy\CancellationPolicyController@relatedObjects');
                 Route::get('/{stay_cancellation_policy}', 'CancellationPolicy\CancellationPolicyController@show');
@@ -2509,10 +2509,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -2530,10 +2530,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -2551,10 +2551,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -2572,10 +2572,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -2593,10 +2593,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -2614,10 +2614,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -2635,10 +2635,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -2656,10 +2656,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -2677,10 +2677,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -2698,10 +2698,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -2719,10 +2719,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -2740,10 +2740,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -2761,10 +2761,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -2782,10 +2782,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -2803,10 +2803,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -2824,10 +2824,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -2845,10 +2845,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroup\AgencyGroupController@index');
                 Route::get('/actions', 'AgencyGroup\AgencyGroupController@getActions');
 
-                Route::get('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@tags');
-                Route::post('{stay_agency_group}/tags ', 'AgencyGroup\AgencyGroupController@saveTags');
-                Route::get('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@addresses');
-                Route::post('{stay_agency_group}/addresses ', 'AgencyGroup\AgencyGroupController@saveAddresses');
+                Route::get('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@tags');
+                Route::post('{stay_agency_group}/tags', 'AgencyGroup\AgencyGroupController@saveTags');
+                Route::get('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@addresses');
+                Route::post('{stay_agency_group}/addresses', 'AgencyGroup\AgencyGroupController@saveAddresses');
 
                 Route::get('/{stay_agency_group}/{subObjects}', 'AgencyGroup\AgencyGroupController@relatedObjects');
                 Route::get('/{stay_agency_group}', 'AgencyGroup\AgencyGroupController@show');
@@ -2866,10 +2866,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{scpds}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{scpds}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{scpds}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{scpds}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{scpds}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{scpds}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -2887,10 +2887,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicy\CancellationPolicyController@index');
                 Route::get('/actions', 'CancellationPolicy\CancellationPolicyController@getActions');
 
-                Route::get('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@tags');
-                Route::post('{stay_cancellation_policy}/tags ', 'CancellationPolicy\CancellationPolicyController@saveTags');
-                Route::get('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@addresses');
-                Route::post('{stay_cancellation_policy}/addresses ', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
+                Route::get('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@tags');
+                Route::post('{stay_cancellation_policy}/tags', 'CancellationPolicy\CancellationPolicyController@saveTags');
+                Route::get('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@addresses');
+                Route::post('{stay_cancellation_policy}/addresses', 'CancellationPolicy\CancellationPolicyController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy}/{subObjects}', 'CancellationPolicy\CancellationPolicyController@relatedObjects');
                 Route::get('/{stay_cancellation_policy}', 'CancellationPolicy\CancellationPolicyController@show');
@@ -2908,10 +2908,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -2929,10 +2929,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -2950,10 +2950,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -2971,10 +2971,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -2992,10 +2992,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -3013,10 +3013,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -3034,10 +3034,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -3055,10 +3055,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -3076,10 +3076,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -3097,10 +3097,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -3118,10 +3118,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -3139,10 +3139,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -3160,10 +3160,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -3181,10 +3181,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -3202,10 +3202,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -3223,10 +3223,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -3244,10 +3244,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -3265,10 +3265,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -3286,10 +3286,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -3307,10 +3307,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -3328,10 +3328,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -3349,10 +3349,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -3370,10 +3370,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -3391,10 +3391,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -3412,10 +3412,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -3433,10 +3433,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -3454,10 +3454,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -3475,10 +3475,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -3496,10 +3496,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -3517,10 +3517,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -3538,10 +3538,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -3559,10 +3559,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -3580,10 +3580,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -3601,10 +3601,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -3622,10 +3622,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -3643,10 +3643,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -3664,10 +3664,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -3685,10 +3685,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -3706,10 +3706,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -3727,10 +3727,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -3748,10 +3748,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -3769,10 +3769,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -3790,10 +3790,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -3811,10 +3811,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -3832,10 +3832,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -3853,10 +3853,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -3874,10 +3874,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -3895,10 +3895,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -3916,10 +3916,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -3937,10 +3937,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -3958,10 +3958,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -3979,10 +3979,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -4000,10 +4000,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -4021,10 +4021,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -4042,10 +4042,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -4063,10 +4063,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -4084,10 +4084,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -4105,10 +4105,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -4126,10 +4126,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -4147,10 +4147,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -4168,10 +4168,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -4189,10 +4189,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -4210,10 +4210,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -4231,10 +4231,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -4252,10 +4252,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -4273,10 +4273,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -4294,10 +4294,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -4315,10 +4315,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -4336,10 +4336,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -4357,10 +4357,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -4378,10 +4378,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -4399,10 +4399,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -4420,10 +4420,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -4441,10 +4441,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -4462,10 +4462,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -4483,10 +4483,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -4504,10 +4504,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -4525,10 +4525,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -4546,10 +4546,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -4567,10 +4567,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -4588,10 +4588,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -4609,10 +4609,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -4630,10 +4630,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -4651,10 +4651,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -4672,10 +4672,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -4693,10 +4693,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -4714,10 +4714,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -4735,10 +4735,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -4756,10 +4756,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -4777,10 +4777,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -4798,10 +4798,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -4819,10 +4819,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -4840,10 +4840,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -4861,10 +4861,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -4882,10 +4882,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -4903,10 +4903,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -4924,10 +4924,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -4945,10 +4945,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -4966,10 +4966,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -4987,10 +4987,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -5008,10 +5008,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -5029,10 +5029,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -5050,10 +5050,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -5071,10 +5071,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -5092,10 +5092,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -5113,10 +5113,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -5134,10 +5134,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -5155,10 +5155,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -5176,10 +5176,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -5197,10 +5197,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -5218,10 +5218,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -5239,10 +5239,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -5260,10 +5260,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -5281,10 +5281,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -5302,10 +5302,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -5323,10 +5323,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                 Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -5344,10 +5344,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -5365,10 +5365,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -5386,10 +5386,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -5407,10 +5407,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -5428,10 +5428,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -5449,10 +5449,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'ProductTypes\ProductTypesController@index');
                 Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-                Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-                Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-                Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-                Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+                Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+                Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+                Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+                Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
                 Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
                 Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -5470,10 +5470,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
                 Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-                Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-                Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-                Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-                Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+                Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+                Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+                Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+                Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
                 Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
                 Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -5491,10 +5491,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Hotels\HotelsController@index');
                 Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-                Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-                Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-                Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-                Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+                Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+                Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+                Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+                Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
                 Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
                 Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -5512,10 +5512,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypes\RoomTypesController@index');
                 Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-                Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-                Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-                Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-                Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+                Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+                Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+                Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+                Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
                 Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
                 Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -5533,10 +5533,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rooms\RoomsController@index');
                 Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-                Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-                Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-                Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-                Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+                Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+                Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+                Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+                Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
                 Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
                 Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -5554,10 +5554,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'TarifTypes\TarifTypesController@index');
                 Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-                Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-                Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-                Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-                Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+                Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+                Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+                Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+                Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
                 Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
                 Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -5575,10 +5575,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Reservations\ReservationsController@index');
                 Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-                Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-                Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-                Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-                Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+                Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+                Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+                Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+                Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
                 Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
                 Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -5596,10 +5596,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
                 Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-                Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-                Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-                Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-                Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+                Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+                Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+                Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+                Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
                 Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
                 Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -5617,10 +5617,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SalesContracts\SalesContractsController@index');
                 Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-                Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-                Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-                Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-                Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+                Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+                Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+                Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+                Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
                 Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
                 Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -5638,10 +5638,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'QuotaContracts\QuotaContractsController@index');
                 Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-                Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-                Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-                Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-                Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+                Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+                Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+                Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+                Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
                 Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
                 Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -5659,10 +5659,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelContracts\HotelContractsController@index');
                 Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-                Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-                Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-                Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-                Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+                Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+                Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+                Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+                Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
                 Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
                 Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -5680,10 +5680,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Rates\RatesController@index');
                 Route::get('/actions', 'Rates\RatesController@getActions');
 
-                Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-                Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-                Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-                Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+                Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+                Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+                Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+                Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
                 Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
                 Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -5701,10 +5701,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RatePrices\RatePricesController@index');
                 Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-                Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-                Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-                Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-                Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+                Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+                Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+                Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+                Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
                 Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
                 Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -5722,10 +5722,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
                 Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-                Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-                Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-                Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-                Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+                Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+                Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+                Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+                Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
                 Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -5743,10 +5743,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
                 Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-                Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-                Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-                Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-                Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+                Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+                Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+                Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+                Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -5764,10 +5764,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Consumers\ConsumersController@index');
                 Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-                Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-                Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-                Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-                Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+                Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+                Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+                Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+                Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
                 Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
                 Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -5785,10 +5785,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                     Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
                     Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-                Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-                Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-                Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-                Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+                Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+                Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+                Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+                Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
                     Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
                     Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -5806,10 +5806,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
                 Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-                Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-                Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-                Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-                Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+                Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+                Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+                Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+                Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
                 Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
                 Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -5827,10 +5827,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Delegations\DelegationsController@index');
                 Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-                Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-                Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-                Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-                Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+                Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+                Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+                Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+                Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
                 Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
                 Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -5848,10 +5848,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RegimeTypes\RegimeTypesController@index');
                 Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-                Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-                Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-                Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-                Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+                Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+                Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+                Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+                Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
                 Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
                 Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -5869,10 +5869,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Regimes\RegimesController@index');
                 Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-                Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-                Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-                Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-                Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+                Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+                Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+                Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+                Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
                 Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
                 Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -5890,10 +5890,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'SupplementTypes\SupplementTypesController@index');
                 Route::get('/actions', 'SupplementTypes\SupplementTypesController@getActions');
 
-                Route::get('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@tags');
-                Route::post('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@saveTags');
-                Route::get('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@addresses');
-                Route::post('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@saveAddresses');
+                Route::get('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@tags');
+                Route::post('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@saveTags');
+                Route::get('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@addresses');
+                Route::post('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@saveAddresses');
 
                 Route::get('/{stay_supplement_types}/{subObjects}', 'SupplementTypes\SupplementTypesController@relatedObjects');
                 Route::get('/{stay_supplement_types}', 'SupplementTypes\SupplementTypesController@show');
@@ -5911,10 +5911,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'ProductGroups\ProductGroupsController@index');
                 Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-                Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-                Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-                Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-                Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+                Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+                Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+                Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+                Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
                 Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
                 Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -5932,10 +5932,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
                 Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-                Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-                Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-                Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-                Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+                Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+                Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+                Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+                Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
                 Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
                 Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -5953,10 +5953,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
                 Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-                Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-                Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-                Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-                Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+                Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+                Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+                Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+                Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
                 Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
                 Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -5974,10 +5974,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
                 Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-                Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-                Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-                Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-                Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+                Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+                Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+                Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+                Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
                 Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
                 Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -5995,10 +5995,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
                 Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-                Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-                Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-                Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-                Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+                Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+                Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+                Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+                Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
                 Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
                 Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -6016,10 +6016,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
                 Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-                Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-                Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-                Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-                Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+                Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+                Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+                Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+                Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
                 Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
                 Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -6037,10 +6037,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
                 Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-                Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-                Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-                Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-                Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+                Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+                Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+                Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+                Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
                 Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -6058,10 +6058,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
                 Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-                Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-                Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-                Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-                Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+                Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+                Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+                Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+                Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
                 Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
                 Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -6079,10 +6079,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'Providers\ProvidersController@index');
                 Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-                Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-                Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-                Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-                Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+                Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+                Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+                Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+                Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
                 Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
                 Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -6100,10 +6100,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                     Route::get('/', 'ProductTypes\ProductTypesController@index');
                     Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-                Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-                Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-                Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-                Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+                Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+                Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+                Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+                Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
                     Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
                     Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -6121,10 +6121,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
                 Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
                 Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-                Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-                Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-                Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-                Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+                Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+                Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+                Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+                Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
                 Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
                 Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -6141,10 +6141,10 @@ Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -6160,10 +6160,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -6179,10 +6179,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -6198,10 +6198,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -6217,10 +6217,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -6236,10 +6236,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -6255,10 +6255,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -6274,10 +6274,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -6293,10 +6293,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -6312,10 +6312,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -6331,10 +6331,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -6350,10 +6350,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -6369,10 +6369,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -6388,10 +6388,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -6407,10 +6407,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -6426,10 +6426,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -6445,10 +6445,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -6464,10 +6464,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -6483,10 +6483,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -6502,10 +6502,10 @@ Route::prefix('supplement-types')->group(function () {
         Route::get('/', 'SupplementTypes\SupplementTypesController@index');
         Route::get('/actions', 'SupplementTypes\SupplementTypesController@getActions');
 
-Route::get('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@tags');
-Route::post('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@saveTags');
-Route::get('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@addresses');
-Route::post('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@saveAddresses');
+Route::get('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@tags');
+Route::post('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@saveTags');
+Route::get('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@addresses');
+Route::post('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@saveAddresses');
 
         Route::get('/{stay_supplement_types}/{subObjects}', 'SupplementTypes\SupplementTypesController@relatedObjects');
         Route::get('/{stay_supplement_types}', 'SupplementTypes\SupplementTypesController@show');
@@ -6521,10 +6521,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -6540,10 +6540,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -6559,10 +6559,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -6578,10 +6578,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -6597,10 +6597,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -6616,10 +6616,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -6635,10 +6635,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -6654,10 +6654,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -6673,10 +6673,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -6692,10 +6692,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -6711,10 +6711,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -6730,10 +6730,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -6749,10 +6749,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -6768,10 +6768,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -6787,10 +6787,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -6806,10 +6806,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -6825,10 +6825,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -6844,10 +6844,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -6863,10 +6863,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -6882,10 +6882,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -6901,10 +6901,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -6920,10 +6920,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -6939,10 +6939,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -6958,10 +6958,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -6977,10 +6977,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -6996,10 +6996,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -7015,10 +7015,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -7034,10 +7034,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -7053,10 +7053,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -7072,10 +7072,10 @@ Route::prefix('supplement-types')->group(function () {
         Route::get('/', 'SupplementTypes\SupplementTypesController@index');
         Route::get('/actions', 'SupplementTypes\SupplementTypesController@getActions');
 
-Route::get('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@tags');
-Route::post('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@saveTags');
-Route::get('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@addresses');
-Route::post('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@saveAddresses');
+Route::get('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@tags');
+Route::post('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@saveTags');
+Route::get('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@addresses');
+Route::post('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@saveAddresses');
 
         Route::get('/{stay_supplement_types}/{subObjects}', 'SupplementTypes\SupplementTypesController@relatedObjects');
         Route::get('/{stay_supplement_types}', 'SupplementTypes\SupplementTypesController@show');
@@ -7091,10 +7091,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -7110,10 +7110,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -7129,10 +7129,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -7148,10 +7148,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -7167,10 +7167,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -7186,10 +7186,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -7205,10 +7205,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -7224,10 +7224,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -7243,10 +7243,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -7262,10 +7262,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -7281,10 +7281,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -7300,10 +7300,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -7319,10 +7319,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -7338,10 +7338,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -7357,10 +7357,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -7376,10 +7376,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -7395,10 +7395,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -7414,10 +7414,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -7433,10 +7433,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -7452,10 +7452,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -7471,10 +7471,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -7490,10 +7490,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -7509,10 +7509,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -7528,10 +7528,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -7547,10 +7547,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -7566,10 +7566,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -7585,10 +7585,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -7604,10 +7604,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -7623,10 +7623,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -7642,10 +7642,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -7661,10 +7661,10 @@ Route::prefix('supplement-types')->group(function () {
         Route::get('/', 'SupplementTypes\SupplementTypesController@index');
         Route::get('/actions', 'SupplementTypes\SupplementTypesController@getActions');
 
-Route::get('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@tags');
-Route::post('{stay_supplement_types}/tags ', 'SupplementTypes\SupplementTypesController@saveTags');
-Route::get('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@addresses');
-Route::post('{stay_supplement_types}/addresses ', 'SupplementTypes\SupplementTypesController@saveAddresses');
+Route::get('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@tags');
+Route::post('{stay_supplement_types}/tags', 'SupplementTypes\SupplementTypesController@saveTags');
+Route::get('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@addresses');
+Route::post('{stay_supplement_types}/addresses', 'SupplementTypes\SupplementTypesController@saveAddresses');
 
         Route::get('/{stay_supplement_types}/{subObjects}', 'SupplementTypes\SupplementTypesController@relatedObjects');
         Route::get('/{stay_supplement_types}', 'SupplementTypes\SupplementTypesController@show');
@@ -7680,10 +7680,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -7699,10 +7699,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -7718,10 +7718,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -7737,10 +7737,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -7756,10 +7756,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -7775,10 +7775,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -7794,10 +7794,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -7813,10 +7813,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -7832,10 +7832,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -7851,10 +7851,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -7870,10 +7870,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -7889,10 +7889,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -7908,10 +7908,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -7927,10 +7927,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -7946,10 +7946,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -7965,10 +7965,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -7984,10 +7984,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -8003,10 +8003,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -8022,10 +8022,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -8041,10 +8041,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -8060,10 +8060,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -8079,10 +8079,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -8098,10 +8098,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -8117,10 +8117,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -8136,10 +8136,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -8155,10 +8155,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -8174,10 +8174,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -8193,10 +8193,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -8212,10 +8212,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -8231,10 +8231,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -8250,10 +8250,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -8269,10 +8269,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -8288,10 +8288,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -8307,10 +8307,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -8326,10 +8326,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -8345,10 +8345,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -8364,10 +8364,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -8383,10 +8383,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -8402,10 +8402,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -8421,10 +8421,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -8440,10 +8440,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -8459,10 +8459,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -8478,10 +8478,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -8497,10 +8497,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -8516,10 +8516,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -8535,10 +8535,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -8554,10 +8554,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -8573,10 +8573,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -8592,10 +8592,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -8611,10 +8611,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -8630,10 +8630,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -8649,10 +8649,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -8668,10 +8668,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -8687,10 +8687,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -8706,10 +8706,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -8725,10 +8725,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -8744,10 +8744,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -8763,10 +8763,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -8782,10 +8782,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -8801,10 +8801,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -8820,10 +8820,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -8839,10 +8839,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -8858,10 +8858,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -8877,10 +8877,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -8896,10 +8896,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -8915,10 +8915,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -8934,10 +8934,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -8953,10 +8953,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -8972,10 +8972,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -8991,10 +8991,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -9010,10 +9010,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -9029,10 +9029,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -9048,10 +9048,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -9067,10 +9067,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -9086,10 +9086,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -9105,10 +9105,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -9124,10 +9124,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -9143,10 +9143,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -9162,10 +9162,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -9181,10 +9181,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -9200,10 +9200,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -9219,10 +9219,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -9238,10 +9238,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -9257,10 +9257,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -9276,10 +9276,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -9295,10 +9295,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -9314,10 +9314,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -9333,10 +9333,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -9352,10 +9352,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -9371,10 +9371,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -9390,10 +9390,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -9409,10 +9409,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -9428,10 +9428,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -9447,10 +9447,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -9466,10 +9466,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -9485,10 +9485,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -9504,10 +9504,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -9523,10 +9523,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -9542,10 +9542,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -9561,10 +9561,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -9580,10 +9580,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -9599,10 +9599,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -9618,10 +9618,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -9637,10 +9637,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -9656,10 +9656,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -9675,10 +9675,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -9694,10 +9694,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -9713,10 +9713,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -9732,10 +9732,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -9751,10 +9751,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -9770,10 +9770,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -9789,10 +9789,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -9808,10 +9808,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -9827,10 +9827,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -9846,10 +9846,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -9865,10 +9865,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -9884,10 +9884,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -9903,10 +9903,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -9922,10 +9922,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -9941,10 +9941,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -9960,10 +9960,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -9979,10 +9979,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -9998,10 +9998,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -10017,10 +10017,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -10036,10 +10036,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -10055,10 +10055,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -10074,10 +10074,10 @@ Route::prefix('regime-consumer-mappings')->group(function () {
         Route::get('/', 'RegimeConsumerMappings\RegimeConsumerMappingsController@index');
         Route::get('/actions', 'RegimeConsumerMappings\RegimeConsumerMappingsController@getActions');
 
-Route::get('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
-Route::post('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
-Route::get('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
-Route::post('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
+Route::get('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
+Route::post('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
+Route::get('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
+Route::post('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_regime_consumer_mappings}/{subObjects}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_regime_consumer_mappings}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@show');
@@ -10093,10 +10093,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -10112,10 +10112,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -10131,10 +10131,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -10150,10 +10150,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -10169,10 +10169,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -10188,10 +10188,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -10207,10 +10207,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -10226,10 +10226,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -10245,10 +10245,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
@@ -10264,10 +10264,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -10283,10 +10283,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -10302,10 +10302,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -10321,10 +10321,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -10340,10 +10340,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -10359,10 +10359,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -10378,10 +10378,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -10397,10 +10397,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -10416,10 +10416,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -10435,10 +10435,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -10454,10 +10454,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -10473,10 +10473,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -10492,10 +10492,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -10511,10 +10511,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -10530,10 +10530,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -10549,10 +10549,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -10568,10 +10568,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -10587,10 +10587,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -10606,10 +10606,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -10625,10 +10625,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -10644,10 +10644,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -10663,10 +10663,10 @@ Route::prefix('regime-consumer-mappings')->group(function () {
         Route::get('/', 'RegimeConsumerMappings\RegimeConsumerMappingsController@index');
         Route::get('/actions', 'RegimeConsumerMappings\RegimeConsumerMappingsController@getActions');
 
-Route::get('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
-Route::post('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
-Route::get('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
-Route::post('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
+Route::get('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
+Route::post('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
+Route::get('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
+Route::post('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_regime_consumer_mappings}/{subObjects}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_regime_consumer_mappings}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@show');
@@ -10682,10 +10682,10 @@ Route::prefix('room-type-occupations')->group(function () {
         Route::get('/', 'RoomTypeOccupations\RoomTypeOccupationsController@index');
         Route::get('/actions', 'RoomTypeOccupations\RoomTypeOccupationsController@getActions');
 
-Route::get('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
-Route::post('{stay_room_type_occupations}/tags ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
-Route::get('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
-Route::post('{stay_room_type_occupations}/addresses ', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
+Route::get('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@tags');
+Route::post('{stay_room_type_occupations}/tags', 'RoomTypeOccupations\RoomTypeOccupationsController@saveTags');
+Route::get('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@addresses');
+Route::post('{stay_room_type_occupations}/addresses', 'RoomTypeOccupations\RoomTypeOccupationsController@saveAddresses');
 
         Route::get('/{stay_room_type_occupations}/{subObjects}', 'RoomTypeOccupations\RoomTypeOccupationsController@relatedObjects');
         Route::get('/{stay_room_type_occupations}', 'RoomTypeOccupations\RoomTypeOccupationsController@show');
@@ -10701,10 +10701,10 @@ Route::prefix('delegations')->group(function () {
         Route::get('/', 'Delegations\DelegationsController@index');
         Route::get('/actions', 'Delegations\DelegationsController@getActions');
 
-Route::get('{stay_delegations}/tags ', 'Delegations\DelegationsController@tags');
-Route::post('{stay_delegations}/tags ', 'Delegations\DelegationsController@saveTags');
-Route::get('{stay_delegations}/addresses ', 'Delegations\DelegationsController@addresses');
-Route::post('{stay_delegations}/addresses ', 'Delegations\DelegationsController@saveAddresses');
+Route::get('{stay_delegations}/tags', 'Delegations\DelegationsController@tags');
+Route::post('{stay_delegations}/tags', 'Delegations\DelegationsController@saveTags');
+Route::get('{stay_delegations}/addresses', 'Delegations\DelegationsController@addresses');
+Route::post('{stay_delegations}/addresses', 'Delegations\DelegationsController@saveAddresses');
 
         Route::get('/{stay_delegations}/{subObjects}', 'Delegations\DelegationsController@relatedObjects');
         Route::get('/{stay_delegations}', 'Delegations\DelegationsController@show');
@@ -10720,10 +10720,10 @@ Route::prefix('regime-types')->group(function () {
         Route::get('/', 'RegimeTypes\RegimeTypesController@index');
         Route::get('/actions', 'RegimeTypes\RegimeTypesController@getActions');
 
-Route::get('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@tags');
-Route::post('{stay_regime_types}/tags ', 'RegimeTypes\RegimeTypesController@saveTags');
-Route::get('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@addresses');
-Route::post('{stay_regime_types}/addresses ', 'RegimeTypes\RegimeTypesController@saveAddresses');
+Route::get('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@tags');
+Route::post('{stay_regime_types}/tags', 'RegimeTypes\RegimeTypesController@saveTags');
+Route::get('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@addresses');
+Route::post('{stay_regime_types}/addresses', 'RegimeTypes\RegimeTypesController@saveAddresses');
 
         Route::get('/{stay_regime_types}/{subObjects}', 'RegimeTypes\RegimeTypesController@relatedObjects');
         Route::get('/{stay_regime_types}', 'RegimeTypes\RegimeTypesController@show');
@@ -10739,10 +10739,10 @@ Route::prefix('regimes')->group(function () {
         Route::get('/', 'Regimes\RegimesController@index');
         Route::get('/actions', 'Regimes\RegimesController@getActions');
 
-Route::get('{stay_regimes}/tags ', 'Regimes\RegimesController@tags');
-Route::post('{stay_regimes}/tags ', 'Regimes\RegimesController@saveTags');
-Route::get('{stay_regimes}/addresses ', 'Regimes\RegimesController@addresses');
-Route::post('{stay_regimes}/addresses ', 'Regimes\RegimesController@saveAddresses');
+Route::get('{stay_regimes}/tags', 'Regimes\RegimesController@tags');
+Route::post('{stay_regimes}/tags', 'Regimes\RegimesController@saveTags');
+Route::get('{stay_regimes}/addresses', 'Regimes\RegimesController@addresses');
+Route::post('{stay_regimes}/addresses', 'Regimes\RegimesController@saveAddresses');
 
         Route::get('/{stay_regimes}/{subObjects}', 'Regimes\RegimesController@relatedObjects');
         Route::get('/{stay_regimes}', 'Regimes\RegimesController@show');
@@ -10758,10 +10758,10 @@ Route::prefix('product-groups')->group(function () {
         Route::get('/', 'ProductGroups\ProductGroupsController@index');
         Route::get('/actions', 'ProductGroups\ProductGroupsController@getActions');
 
-Route::get('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@tags');
-Route::post('{stay_product_groups}/tags ', 'ProductGroups\ProductGroupsController@saveTags');
-Route::get('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@addresses');
-Route::post('{stay_product_groups}/addresses ', 'ProductGroups\ProductGroupsController@saveAddresses');
+Route::get('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@tags');
+Route::post('{stay_product_groups}/tags', 'ProductGroups\ProductGroupsController@saveTags');
+Route::get('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@addresses');
+Route::post('{stay_product_groups}/addresses', 'ProductGroups\ProductGroupsController@saveAddresses');
 
         Route::get('/{stay_product_groups}/{subObjects}', 'ProductGroups\ProductGroupsController@relatedObjects');
         Route::get('/{stay_product_groups}', 'ProductGroups\ProductGroupsController@show');
@@ -10777,10 +10777,10 @@ Route::prefix('offer-supplement-types')->group(function () {
         Route::get('/', 'OfferSupplementTypes\OfferSupplementTypesController@index');
         Route::get('/actions', 'OfferSupplementTypes\OfferSupplementTypesController@getActions');
 
-Route::get('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
-Route::post('{stay_offer_supplement_types}/tags ', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
-Route::get('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
-Route::post('{stay_offer_supplement_types}/addresses ', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
+Route::get('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@tags');
+Route::post('{stay_offer_supplement_types}/tags', 'OfferSupplementTypes\OfferSupplementTypesController@saveTags');
+Route::get('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@addresses');
+Route::post('{stay_offer_supplement_types}/addresses', 'OfferSupplementTypes\OfferSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_offer_supplement_types}/{subObjects}', 'OfferSupplementTypes\OfferSupplementTypesController@relatedObjects');
         Route::get('/{stay_offer_supplement_types}', 'OfferSupplementTypes\OfferSupplementTypesController@show');
@@ -10796,10 +10796,10 @@ Route::prefix('hotel-contracts')->group(function () {
         Route::get('/', 'HotelContracts\HotelContractsController@index');
         Route::get('/actions', 'HotelContracts\HotelContractsController@getActions');
 
-Route::get('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@tags');
-Route::post('{stay_hotel_contracts}/tags ', 'HotelContracts\HotelContractsController@saveTags');
-Route::get('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@addresses');
-Route::post('{stay_hotel_contracts}/addresses ', 'HotelContracts\HotelContractsController@saveAddresses');
+Route::get('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@tags');
+Route::post('{stay_hotel_contracts}/tags', 'HotelContracts\HotelContractsController@saveTags');
+Route::get('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@addresses');
+Route::post('{stay_hotel_contracts}/addresses', 'HotelContracts\HotelContractsController@saveAddresses');
 
         Route::get('/{stay_hotel_contracts}/{subObjects}', 'HotelContracts\HotelContractsController@relatedObjects');
         Route::get('/{stay_hotel_contracts}', 'HotelContracts\HotelContractsController@show');
@@ -10815,10 +10815,10 @@ Route::prefix('providers')->group(function () {
         Route::get('/', 'Providers\ProvidersController@index');
         Route::get('/actions', 'Providers\ProvidersController@getActions');
 
-Route::get('{stay_providers}/tags ', 'Providers\ProvidersController@tags');
-Route::post('{stay_providers}/tags ', 'Providers\ProvidersController@saveTags');
-Route::get('{stay_providers}/addresses ', 'Providers\ProvidersController@addresses');
-Route::post('{stay_providers}/addresses ', 'Providers\ProvidersController@saveAddresses');
+Route::get('{stay_providers}/tags', 'Providers\ProvidersController@tags');
+Route::post('{stay_providers}/tags', 'Providers\ProvidersController@saveTags');
+Route::get('{stay_providers}/addresses', 'Providers\ProvidersController@addresses');
+Route::post('{stay_providers}/addresses', 'Providers\ProvidersController@saveAddresses');
 
         Route::get('/{stay_providers}/{subObjects}', 'Providers\ProvidersController@relatedObjects');
         Route::get('/{stay_providers}', 'Providers\ProvidersController@show');
@@ -10834,10 +10834,10 @@ Route::prefix('main-purchase-contracts')->group(function () {
         Route::get('/', 'MainPurchaseContracts\MainPurchaseContractsController@index');
         Route::get('/actions', 'MainPurchaseContracts\MainPurchaseContractsController@getActions');
 
-Route::get('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
-Route::post('{stay_main_purchase_contracts}/tags ', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
-Route::get('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
-Route::post('{stay_main_purchase_contracts}/addresses ', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
+Route::get('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@tags');
+Route::post('{stay_main_purchase_contracts}/tags', 'MainPurchaseContracts\MainPurchaseContractsController@saveTags');
+Route::get('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@addresses');
+Route::post('{stay_main_purchase_contracts}/addresses', 'MainPurchaseContracts\MainPurchaseContractsController@saveAddresses');
 
         Route::get('/{stay_main_purchase_contracts}/{subObjects}', 'MainPurchaseContracts\MainPurchaseContractsController@relatedObjects');
         Route::get('/{stay_main_purchase_contracts}', 'MainPurchaseContracts\MainPurchaseContractsController@show');
@@ -10853,10 +10853,10 @@ Route::prefix('quota-contracts')->group(function () {
         Route::get('/', 'QuotaContracts\QuotaContractsController@index');
         Route::get('/actions', 'QuotaContracts\QuotaContractsController@getActions');
 
-Route::get('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@tags');
-Route::post('{stay_quota_contracts}/tags ', 'QuotaContracts\QuotaContractsController@saveTags');
-Route::get('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@addresses');
-Route::post('{stay_quota_contracts}/addresses ', 'QuotaContracts\QuotaContractsController@saveAddresses');
+Route::get('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@tags');
+Route::post('{stay_quota_contracts}/tags', 'QuotaContracts\QuotaContractsController@saveTags');
+Route::get('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@addresses');
+Route::post('{stay_quota_contracts}/addresses', 'QuotaContracts\QuotaContractsController@saveAddresses');
 
         Route::get('/{stay_quota_contracts}/{subObjects}', 'QuotaContracts\QuotaContractsController@relatedObjects');
         Route::get('/{stay_quota_contracts}', 'QuotaContracts\QuotaContractsController@show');
@@ -10872,10 +10872,10 @@ Route::prefix('hotels')->group(function () {
         Route::get('/', 'Hotels\HotelsController@index');
         Route::get('/actions', 'Hotels\HotelsController@getActions');
 
-Route::get('{stay_hotels}/tags ', 'Hotels\HotelsController@tags');
-Route::post('{stay_hotels}/tags ', 'Hotels\HotelsController@saveTags');
-Route::get('{stay_hotels}/addresses ', 'Hotels\HotelsController@addresses');
-Route::post('{stay_hotels}/addresses ', 'Hotels\HotelsController@saveAddresses');
+Route::get('{stay_hotels}/tags', 'Hotels\HotelsController@tags');
+Route::post('{stay_hotels}/tags', 'Hotels\HotelsController@saveTags');
+Route::get('{stay_hotels}/addresses', 'Hotels\HotelsController@addresses');
+Route::post('{stay_hotels}/addresses', 'Hotels\HotelsController@saveAddresses');
 
         Route::get('/{stay_hotels}/{subObjects}', 'Hotels\HotelsController@relatedObjects');
         Route::get('/{stay_hotels}', 'Hotels\HotelsController@show');
@@ -10891,10 +10891,10 @@ Route::prefix('rates')->group(function () {
         Route::get('/', 'Rates\RatesController@index');
         Route::get('/actions', 'Rates\RatesController@getActions');
 
-Route::get('{stay_rates}/tags ', 'Rates\RatesController@tags');
-Route::post('{stay_rates}/tags ', 'Rates\RatesController@saveTags');
-Route::get('{stay_rates}/addresses ', 'Rates\RatesController@addresses');
-Route::post('{stay_rates}/addresses ', 'Rates\RatesController@saveAddresses');
+Route::get('{stay_rates}/tags', 'Rates\RatesController@tags');
+Route::post('{stay_rates}/tags', 'Rates\RatesController@saveTags');
+Route::get('{stay_rates}/addresses', 'Rates\RatesController@addresses');
+Route::post('{stay_rates}/addresses', 'Rates\RatesController@saveAddresses');
 
         Route::get('/{stay_rates}/{subObjects}', 'Rates\RatesController@relatedObjects');
         Route::get('/{stay_rates}', 'Rates\RatesController@show');
@@ -10910,10 +10910,10 @@ Route::prefix('room-types')->group(function () {
         Route::get('/', 'RoomTypes\RoomTypesController@index');
         Route::get('/actions', 'RoomTypes\RoomTypesController@getActions');
 
-Route::get('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@tags');
-Route::post('{stay_room_types}/tags ', 'RoomTypes\RoomTypesController@saveTags');
-Route::get('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@addresses');
-Route::post('{stay_room_types}/addresses ', 'RoomTypes\RoomTypesController@saveAddresses');
+Route::get('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@tags');
+Route::post('{stay_room_types}/tags', 'RoomTypes\RoomTypesController@saveTags');
+Route::get('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@addresses');
+Route::post('{stay_room_types}/addresses', 'RoomTypes\RoomTypesController@saveAddresses');
 
         Route::get('/{stay_room_types}/{subObjects}', 'RoomTypes\RoomTypesController@relatedObjects');
         Route::get('/{stay_room_types}', 'RoomTypes\RoomTypesController@show');
@@ -10929,10 +10929,10 @@ Route::prefix('reservations')->group(function () {
         Route::get('/', 'Reservations\ReservationsController@index');
         Route::get('/actions', 'Reservations\ReservationsController@getActions');
 
-Route::get('{stay_reservations}/tags ', 'Reservations\ReservationsController@tags');
-Route::post('{stay_reservations}/tags ', 'Reservations\ReservationsController@saveTags');
-Route::get('{stay_reservations}/addresses ', 'Reservations\ReservationsController@addresses');
-Route::post('{stay_reservations}/addresses ', 'Reservations\ReservationsController@saveAddresses');
+Route::get('{stay_reservations}/tags', 'Reservations\ReservationsController@tags');
+Route::post('{stay_reservations}/tags', 'Reservations\ReservationsController@saveTags');
+Route::get('{stay_reservations}/addresses', 'Reservations\ReservationsController@addresses');
+Route::post('{stay_reservations}/addresses', 'Reservations\ReservationsController@saveAddresses');
 
         Route::get('/{stay_reservations}/{subObjects}', 'Reservations\ReservationsController@relatedObjects');
         Route::get('/{stay_reservations}', 'Reservations\ReservationsController@show');
@@ -10948,10 +10948,10 @@ Route::prefix('sales-contracts')->group(function () {
         Route::get('/', 'SalesContracts\SalesContractsController@index');
         Route::get('/actions', 'SalesContracts\SalesContractsController@getActions');
 
-Route::get('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@tags');
-Route::post('{stay_sales_contracts}/tags ', 'SalesContracts\SalesContractsController@saveTags');
-Route::get('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@addresses');
-Route::post('{stay_sales_contracts}/addresses ', 'SalesContracts\SalesContractsController@saveAddresses');
+Route::get('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@tags');
+Route::post('{stay_sales_contracts}/tags', 'SalesContracts\SalesContractsController@saveTags');
+Route::get('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@addresses');
+Route::post('{stay_sales_contracts}/addresses', 'SalesContracts\SalesContractsController@saveAddresses');
 
         Route::get('/{stay_sales_contracts}/{subObjects}', 'SalesContracts\SalesContractsController@relatedObjects');
         Route::get('/{stay_sales_contracts}', 'SalesContracts\SalesContractsController@show');
@@ -10967,10 +10967,10 @@ Route::prefix('rate-prices')->group(function () {
         Route::get('/', 'RatePrices\RatePricesController@index');
         Route::get('/actions', 'RatePrices\RatePricesController@getActions');
 
-Route::get('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@tags');
-Route::post('{stay_rate_prices}/tags ', 'RatePrices\RatePricesController@saveTags');
-Route::get('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@addresses');
-Route::post('{stay_rate_prices}/addresses ', 'RatePrices\RatePricesController@saveAddresses');
+Route::get('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@tags');
+Route::post('{stay_rate_prices}/tags', 'RatePrices\RatePricesController@saveTags');
+Route::get('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@addresses');
+Route::post('{stay_rate_prices}/addresses', 'RatePrices\RatePricesController@saveAddresses');
 
         Route::get('/{stay_rate_prices}/{subObjects}', 'RatePrices\RatePricesController@relatedObjects');
         Route::get('/{stay_rate_prices}', 'RatePrices\RatePricesController@show');
@@ -10986,10 +10986,10 @@ Route::prefix('tarif-types')->group(function () {
         Route::get('/', 'TarifTypes\TarifTypesController@index');
         Route::get('/actions', 'TarifTypes\TarifTypesController@getActions');
 
-Route::get('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@tags');
-Route::post('{stay_tarif_types}/tags ', 'TarifTypes\TarifTypesController@saveTags');
-Route::get('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@addresses');
-Route::post('{stay_tarif_types}/addresses ', 'TarifTypes\TarifTypesController@saveAddresses');
+Route::get('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@tags');
+Route::post('{stay_tarif_types}/tags', 'TarifTypes\TarifTypesController@saveTags');
+Route::get('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@addresses');
+Route::post('{stay_tarif_types}/addresses', 'TarifTypes\TarifTypesController@saveAddresses');
 
         Route::get('/{stay_tarif_types}/{subObjects}', 'TarifTypes\TarifTypesController@relatedObjects');
         Route::get('/{stay_tarif_types}', 'TarifTypes\TarifTypesController@show');
@@ -11005,10 +11005,10 @@ Route::prefix('hotel-supplement-classes')->group(function () {
         Route::get('/', 'HotelSupplementClasses\HotelSupplementClassesController@index');
         Route::get('/actions', 'HotelSupplementClasses\HotelSupplementClassesController@getActions');
 
-Route::get('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
-Route::post('{stay_hotel_supplement_classes}/tags ', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
-Route::get('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
-Route::post('{stay_hotel_supplement_classes}/addresses ', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
+Route::get('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@tags');
+Route::post('{stay_hotel_supplement_classes}/tags', 'HotelSupplementClasses\HotelSupplementClassesController@saveTags');
+Route::get('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@addresses');
+Route::post('{stay_hotel_supplement_classes}/addresses', 'HotelSupplementClasses\HotelSupplementClassesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_classes}/{subObjects}', 'HotelSupplementClasses\HotelSupplementClassesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_classes}', 'HotelSupplementClasses\HotelSupplementClassesController@show');
@@ -11024,10 +11024,10 @@ Route::prefix('hotel-supplement-types')->group(function () {
         Route::get('/', 'HotelSupplementTypes\HotelSupplementTypesController@index');
         Route::get('/actions', 'HotelSupplementTypes\HotelSupplementTypesController@getActions');
 
-Route::get('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
-Route::post('{stay_hotel_supplement_types}/tags ', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
-Route::get('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
-Route::post('{stay_hotel_supplement_types}/addresses ', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
+Route::get('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@tags');
+Route::post('{stay_hotel_supplement_types}/tags', 'HotelSupplementTypes\HotelSupplementTypesController@saveTags');
+Route::get('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@addresses');
+Route::post('{stay_hotel_supplement_types}/addresses', 'HotelSupplementTypes\HotelSupplementTypesController@saveAddresses');
 
         Route::get('/{stay_hotel_supplement_types}/{subObjects}', 'HotelSupplementTypes\HotelSupplementTypesController@relatedObjects');
         Route::get('/{stay_hotel_supplement_types}', 'HotelSupplementTypes\HotelSupplementTypesController@show');
@@ -11043,10 +11043,10 @@ Route::prefix('hotel-supplements')->group(function () {
         Route::get('/', 'HotelSupplements\HotelSupplementsController@index');
         Route::get('/actions', 'HotelSupplements\HotelSupplementsController@getActions');
 
-Route::get('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@tags');
-Route::post('{stay_hotel_supplements}/tags ', 'HotelSupplements\HotelSupplementsController@saveTags');
-Route::get('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@addresses');
-Route::post('{stay_hotel_supplements}/addresses ', 'HotelSupplements\HotelSupplementsController@saveAddresses');
+Route::get('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@tags');
+Route::post('{stay_hotel_supplements}/tags', 'HotelSupplements\HotelSupplementsController@saveTags');
+Route::get('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@addresses');
+Route::post('{stay_hotel_supplements}/addresses', 'HotelSupplements\HotelSupplementsController@saveAddresses');
 
         Route::get('/{stay_hotel_supplements}/{subObjects}', 'HotelSupplements\HotelSupplementsController@relatedObjects');
         Route::get('/{stay_hotel_supplements}', 'HotelSupplements\HotelSupplementsController@show');
@@ -11062,10 +11062,10 @@ Route::prefix('regime-consumer-mappings')->group(function () {
         Route::get('/', 'RegimeConsumerMappings\RegimeConsumerMappingsController@index');
         Route::get('/actions', 'RegimeConsumerMappings\RegimeConsumerMappingsController@getActions');
 
-Route::get('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
-Route::post('{stay_regime_consumer_mappings}/tags ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
-Route::get('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
-Route::post('{stay_regime_consumer_mappings}/addresses ', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
+Route::get('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@tags');
+Route::post('{stay_regime_consumer_mappings}/tags', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveTags');
+Route::get('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@addresses');
+Route::post('{stay_regime_consumer_mappings}/addresses', 'RegimeConsumerMappings\RegimeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_regime_consumer_mappings}/{subObjects}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_regime_consumer_mappings}', 'RegimeConsumerMappings\RegimeConsumerMappingsController@show');
@@ -11081,10 +11081,10 @@ Route::prefix('hotel-consumer-mappings')->group(function () {
         Route::get('/', 'HotelConsumerMappings\HotelConsumerMappingsController@index');
         Route::get('/actions', 'HotelConsumerMappings\HotelConsumerMappingsController@getActions');
 
-Route::get('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
-Route::post('{stay_hotel_consumer_mappings}/tags ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
-Route::get('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
-Route::post('{stay_hotel_consumer_mappings}/addresses ', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
+Route::get('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@tags');
+Route::post('{stay_hotel_consumer_mappings}/tags', 'HotelConsumerMappings\HotelConsumerMappingsController@saveTags');
+Route::get('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@addresses');
+Route::post('{stay_hotel_consumer_mappings}/addresses', 'HotelConsumerMappings\HotelConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_consumer_mappings}/{subObjects}', 'HotelConsumerMappings\HotelConsumerMappingsController@relatedObjects');
         Route::get('/{stay_hotel_consumer_mappings}', 'HotelConsumerMappings\HotelConsumerMappingsController@show');
@@ -11100,10 +11100,10 @@ Route::prefix('consumers')->group(function () {
         Route::get('/', 'Consumers\ConsumersController@index');
         Route::get('/actions', 'Consumers\ConsumersController@getActions');
 
-Route::get('{stay_consumers}/tags ', 'Consumers\ConsumersController@tags');
-Route::post('{stay_consumers}/tags ', 'Consumers\ConsumersController@saveTags');
-Route::get('{stay_consumers}/addresses ', 'Consumers\ConsumersController@addresses');
-Route::post('{stay_consumers}/addresses ', 'Consumers\ConsumersController@saveAddresses');
+Route::get('{stay_consumers}/tags', 'Consumers\ConsumersController@tags');
+Route::post('{stay_consumers}/tags', 'Consumers\ConsumersController@saveTags');
+Route::get('{stay_consumers}/addresses', 'Consumers\ConsumersController@addresses');
+Route::post('{stay_consumers}/addresses', 'Consumers\ConsumersController@saveAddresses');
 
         Route::get('/{stay_consumers}/{subObjects}', 'Consumers\ConsumersController@relatedObjects');
         Route::get('/{stay_consumers}', 'Consumers\ConsumersController@show');
@@ -11119,10 +11119,10 @@ Route::prefix('hotel-provider-mappings')->group(function () {
         Route::get('/', 'HotelProviderMappings\HotelProviderMappingsController@index');
         Route::get('/actions', 'HotelProviderMappings\HotelProviderMappingsController@getActions');
 
-Route::get('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@tags');
-Route::post('{stay_hotel_provider_mappings}/tags ', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
-Route::get('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
-Route::post('{stay_hotel_provider_mappings}/addresses ', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
+Route::get('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@tags');
+Route::post('{stay_hotel_provider_mappings}/tags', 'HotelProviderMappings\HotelProviderMappingsController@saveTags');
+Route::get('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@addresses');
+Route::post('{stay_hotel_provider_mappings}/addresses', 'HotelProviderMappings\HotelProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_hotel_provider_mappings}/{subObjects}', 'HotelProviderMappings\HotelProviderMappingsController@relatedObjects');
         Route::get('/{stay_hotel_provider_mappings}', 'HotelProviderMappings\HotelProviderMappingsController@show');
@@ -11138,10 +11138,10 @@ Route::prefix('room-type-consumer-mappings')->group(function () {
         Route::get('/', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@index');
         Route::get('/actions', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@getActions');
 
-Route::get('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
-Route::post('{stay_room_type_consumer_mappings}/tags ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
-Route::get('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
-Route::post('{stay_room_type_consumer_mappings}/addresses ', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
+Route::get('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@tags');
+Route::post('{stay_room_type_consumer_mappings}/tags', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveTags');
+Route::get('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@addresses');
+Route::post('{stay_room_type_consumer_mappings}/addresses', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_consumer_mappings}/{subObjects}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@relatedObjects');
         Route::get('/{stay_room_type_consumer_mappings}', 'RoomTypeConsumerMappings\RoomTypeConsumerMappingsController@show');
@@ -11157,10 +11157,10 @@ Route::prefix('room-type-provider-mappings')->group(function () {
         Route::get('/', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@index');
         Route::get('/actions', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@getActions');
 
-Route::get('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
-Route::post('{stay_room_type_provider_mappings}/tags ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
-Route::get('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
-Route::post('{stay_room_type_provider_mappings}/addresses ', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
+Route::get('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@tags');
+Route::post('{stay_room_type_provider_mappings}/tags', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveTags');
+Route::get('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@addresses');
+Route::post('{stay_room_type_provider_mappings}/addresses', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@saveAddresses');
 
         Route::get('/{stay_room_type_provider_mappings}/{subObjects}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@relatedObjects');
         Route::get('/{stay_room_type_provider_mappings}', 'RoomTypeProviderMappings\RoomTypeProviderMappingsController@show');
@@ -11176,10 +11176,10 @@ Route::prefix('agency-groups')->group(function () {
         Route::get('/', 'AgencyGroups\AgencyGroupsController@index');
         Route::get('/actions', 'AgencyGroups\AgencyGroupsController@getActions');
 
-Route::get('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@tags');
-Route::post('{stay_agency_groups}/tags ', 'AgencyGroups\AgencyGroupsController@saveTags');
-Route::get('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@addresses');
-Route::post('{stay_agency_groups}/addresses ', 'AgencyGroups\AgencyGroupsController@saveAddresses');
+Route::get('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@tags');
+Route::post('{stay_agency_groups}/tags', 'AgencyGroups\AgencyGroupsController@saveTags');
+Route::get('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@addresses');
+Route::post('{stay_agency_groups}/addresses', 'AgencyGroups\AgencyGroupsController@saveAddresses');
 
         Route::get('/{stay_agency_groups}/{subObjects}', 'AgencyGroups\AgencyGroupsController@relatedObjects');
         Route::get('/{stay_agency_groups}', 'AgencyGroups\AgencyGroupsController@show');
@@ -11195,10 +11195,10 @@ Route::prefix('cancellation-policies')->group(function () {
         Route::get('/', 'CancellationPolicies\CancellationPoliciesController@index');
         Route::get('/actions', 'CancellationPolicies\CancellationPoliciesController@getActions');
 
-Route::get('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@tags');
-Route::post('{stay_cancellation_policies}/tags ', 'CancellationPolicies\CancellationPoliciesController@saveTags');
-Route::get('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@addresses');
-Route::post('{stay_cancellation_policies}/addresses ', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
+Route::get('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@tags');
+Route::post('{stay_cancellation_policies}/tags', 'CancellationPolicies\CancellationPoliciesController@saveTags');
+Route::get('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@addresses');
+Route::post('{stay_cancellation_policies}/addresses', 'CancellationPolicies\CancellationPoliciesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policies}/{subObjects}', 'CancellationPolicies\CancellationPoliciesController@relatedObjects');
         Route::get('/{stay_cancellation_policies}', 'CancellationPolicies\CancellationPoliciesController@show');
@@ -11214,10 +11214,10 @@ Route::prefix('cancellation-policy-dates')->group(function () {
         Route::get('/', 'CancellationPolicyDates\CancellationPolicyDatesController@index');
         Route::get('/actions', 'CancellationPolicyDates\CancellationPolicyDatesController@getActions');
 
-Route::get('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
-Route::post('{stay_cancellation_policy_dates}/tags ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
-Route::get('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
-Route::post('{stay_cancellation_policy_dates}/addresses ', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
+Route::get('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@tags');
+Route::post('{stay_cancellation_policy_dates}/tags', 'CancellationPolicyDates\CancellationPolicyDatesController@saveTags');
+Route::get('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@addresses');
+Route::post('{stay_cancellation_policy_dates}/addresses', 'CancellationPolicyDates\CancellationPolicyDatesController@saveAddresses');
 
         Route::get('/{stay_cancellation_policy_dates}/{subObjects}', 'CancellationPolicyDates\CancellationPolicyDatesController@relatedObjects');
         Route::get('/{stay_cancellation_policy_dates}', 'CancellationPolicyDates\CancellationPolicyDatesController@show');
@@ -11233,10 +11233,10 @@ Route::prefix('product-types')->group(function () {
         Route::get('/', 'ProductTypes\ProductTypesController@index');
         Route::get('/actions', 'ProductTypes\ProductTypesController@getActions');
 
-Route::get('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@tags');
-Route::post('{stay_product_types}/tags ', 'ProductTypes\ProductTypesController@saveTags');
-Route::get('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@addresses');
-Route::post('{stay_product_types}/addresses ', 'ProductTypes\ProductTypesController@saveAddresses');
+Route::get('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@tags');
+Route::post('{stay_product_types}/tags', 'ProductTypes\ProductTypesController@saveTags');
+Route::get('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@addresses');
+Route::post('{stay_product_types}/addresses', 'ProductTypes\ProductTypesController@saveAddresses');
 
         Route::get('/{stay_product_types}/{subObjects}', 'ProductTypes\ProductTypesController@relatedObjects');
         Route::get('/{stay_product_types}', 'ProductTypes\ProductTypesController@show');
@@ -11252,10 +11252,10 @@ Route::prefix('room-categories')->group(function () {
         Route::get('/', 'RoomCategories\RoomCategoriesController@index');
         Route::get('/actions', 'RoomCategories\RoomCategoriesController@getActions');
 
-Route::get('{stay_room_categories}/tags ', 'RoomCategories\RoomCategoriesController@tags');
-Route::post('{stay_room_categories}/tags ', 'RoomCategories\RoomCategoriesController@saveTags');
-Route::get('{stay_room_categories}/addresses ', 'RoomCategories\RoomCategoriesController@addresses');
-Route::post('{stay_room_categories}/addresses ', 'RoomCategories\RoomCategoriesController@saveAddresses');
+Route::get('{stay_room_categories}/tags', 'RoomCategories\RoomCategoriesController@tags');
+Route::post('{stay_room_categories}/tags', 'RoomCategories\RoomCategoriesController@saveTags');
+Route::get('{stay_room_categories}/addresses', 'RoomCategories\RoomCategoriesController@addresses');
+Route::post('{stay_room_categories}/addresses', 'RoomCategories\RoomCategoriesController@saveAddresses');
 
         Route::get('/{stay_room_categories}/{subObjects}', 'RoomCategories\RoomCategoriesController@relatedObjects');
         Route::get('/{stay_room_categories}', 'RoomCategories\RoomCategoriesController@show');
@@ -11271,10 +11271,10 @@ Route::prefix('rooms')->group(function () {
         Route::get('/', 'Rooms\RoomsController@index');
         Route::get('/actions', 'Rooms\RoomsController@getActions');
 
-Route::get('{stay_rooms}/tags ', 'Rooms\RoomsController@tags');
-Route::post('{stay_rooms}/tags ', 'Rooms\RoomsController@saveTags');
-Route::get('{stay_rooms}/addresses ', 'Rooms\RoomsController@addresses');
-Route::post('{stay_rooms}/addresses ', 'Rooms\RoomsController@saveAddresses');
+Route::get('{stay_rooms}/tags', 'Rooms\RoomsController@tags');
+Route::post('{stay_rooms}/tags', 'Rooms\RoomsController@saveTags');
+Route::get('{stay_rooms}/addresses', 'Rooms\RoomsController@addresses');
+Route::post('{stay_rooms}/addresses', 'Rooms\RoomsController@saveAddresses');
 
         Route::get('/{stay_rooms}/{subObjects}', 'Rooms\RoomsController@relatedObjects');
         Route::get('/{stay_rooms}', 'Rooms\RoomsController@show');
